@@ -123,7 +123,7 @@
       ],
       "size": "50.69MB",
       "version": "2.53.5",
-      "viewCount": 886
+      "viewCount": 887
     },
     "-OVmFjg_mn79KF7nlnYw": {
       "addedTimestamp": 1753189906717,
@@ -626,7 +626,7 @@
       "ratingCount": 269,
       "size": "38.76MB",
       "version": "12.6.4",
-      "viewCount": 5561
+      "viewCount": 5563
     },
     "-O_LYpSrI23ulb7VNkPo": {
       "addedTimestamp": 1758093858163,
@@ -1080,7 +1080,7 @@
       "ratingCount": 1538,
       "size": "107.83MB",
       "version": "2026.13.01",
-      "viewCount": 4898
+      "viewCount": 4899
     },
     "-OdJ3wi8bNQuMS1UHOFP": {
       "addedTimestamp": 1762347173800,
@@ -2194,7 +2194,7 @@
       "showNewBadge": true,
       "size": "77.48MB",
       "version": "14.27.0",
-      "viewCount": 1883
+      "viewCount": 1884
     },
     "-OyNAjIOHgP-URzwzo1y": {
       "addedTimestamp": 1784964642695,
@@ -2287,7 +2287,7 @@
       "showNewBadge": true,
       "size": "43.13MB",
       "version": "2.50.1",
-      "viewCount": 7074
+      "viewCount": 7076
     },
     "-Oys6XaTF70qcmFjhseK": {
       "addedTimestamp": 1785500412902,
@@ -2371,7 +2371,7 @@
       "showNewBadge": true,
       "size": "11.50M",
       "version": "1.6.0",
-      "viewCount": 15517
+      "viewCount": 15519
     },
     "-OzQ7EQPskWdgoTbGD4N": {
       "addedTimestamp": 1786087798563,
@@ -2906,7 +2906,7 @@
       "showNewBadge": true,
       "size": "123.69MB",
       "version": "21.20.405",
-      "viewCount": 17120
+      "viewCount": 17122
     },
     "-P4MS9uhVyriTs1jb2BC": {
       "addedTimestamp": 1792468626854,
@@ -2990,7 +2990,7 @@
       "showNewBadge": true,
       "size": "61.85MB",
       "version": "33.3",
-      "viewCount": 3474
+      "viewCount": 3475
     },
     "-P83Ev2qx4GGllQAo9Zs": {
       "addedTimestamp": 1796441354916,
@@ -3144,7 +3144,7 @@
       "showNewBadge": true,
       "size": "333.9MB",
       "version": "20.5.0",
-      "viewCount": 33391
+      "viewCount": 33395
     },
     "-P9CeQlYZVEhPvpCJ9LF": {
       "addedTimestamp": 1797673041441,
@@ -3174,7 +3174,7 @@
       "showNewBadge": true,
       "size": "10.55MB",
       "version": "2.97",
-      "viewCount": 17408
+      "viewCount": 17409
     },
     "-P9CoCsehY9qJNolkPpS": {
       "addedTimestamp": 1797675606058,
@@ -3203,7 +3203,7 @@
       "showNewBadge": true,
       "size": "333.26MB",
       "version": "19.6.0.",
-      "viewCount": 58144
+      "viewCount": 58146
     },
     "-P9HA0So9o-3AgWbCe94": {
       "addedTimestamp": 1797748693090,
@@ -3287,7 +3287,7 @@
       "showNewBadge": true,
       "size": "6.44MB",
       "version": "1.0.817",
-      "viewCount": 18633
+      "viewCount": 18638
     }
   },
   "eventConfig": {
@@ -3887,6 +3887,12 @@
       "message": "Cyclo App Store is now available (v1.0.817). Open to download!",
       "timestamp": 1797752221230,
       "title": "App Updated: Cyclo App Store"
+    },
+    "-P9I9luwMjGbryDOwEUx": {
+      "imageUrl": "",
+      "message": "❗️Jo jo buy kiya  premium o fir se uska token dalo orna peyment prove do screenshot ke sath fir premium active ho jayega",
+      "timestamp": 1797765406768,
+      "title": "❗️Jo jo buy kiya o fir se uska token dalo orna peyment prove do screenshot ke sath fir premium active ho jayega"
     }
   },
   "notificationConfig": {
@@ -3953,6 +3959,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1797765406324
+    "appsUpdatedAt": 1797765529205
   }
 }
