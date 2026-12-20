@@ -3904,7 +3904,7 @@
     "force_update": true,
     "latest_version_code": 819,
     "latest_version_name": "1.0.819",
-    "timestamp": 1797775806909,
+    "timestamp": 1797775813374,
     "update_message": "New features and bug fixes",
     "update_mode": "direct",
     "update_url": "https://github.com/PremiumAppsFree/apk-storage/releases/download/V1/x.App.Store_1.0.819.apk"
@@ -3960,6 +3960,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1797775809590
+    "appsUpdatedAt": 1797775816181
   }
 }
