@@ -2152,7 +2152,7 @@
       "showNewBadge": true,
       "size": "143.16MB",
       "version": "4.21.0",
-      "viewCount": 7952
+      "viewCount": 7953
     },
     "-Oy2TsOMQKDfyDMS0Gij": {
       "addedTimestamp": 1784617339226,
@@ -3203,7 +3203,7 @@
       "showNewBadge": true,
       "size": "333.26MB",
       "version": "19.6.0.",
-      "viewCount": 57829
+      "viewCount": 57830
     },
     "-P9Cv6RoDYAVqbuuoc_e": {
       "addedTimestamp": 1797677414625,
@@ -3259,8 +3259,8 @@
       "version": "1.0.815",
       "viewCount": 18450
     },
-    "-P9H5HwSUHA10Bu0TLmB": {
-      "addedTimestamp": 1797747453991,
+    "-P9HA0So9o-3AgWbCe94": {
+      "addedTimestamp": 1797748693090,
       "androidVersion": "18",
       "averageRating": 0,
       "category": "Ai Video",
@@ -3275,9 +3275,9 @@
       "isNew": true,
       "link": "https://devuploads.com/qwehyghpzghh",
       "link2": "",
-      "link3": "",
+      "link3": "https://github.com/PremiumAppsFree/apk-storage/releases/download/V1/VideoGPT_3.1_Premium_LifeTime.apk",
       "name": "VideoGPT",
-      "newSignalTimestamp": 1797747453991,
+      "newSignalTimestamp": 1797748693090,
       "playStoreLink": "https://play.google.com/store/apps/details?id=com.elven.video",
       "ratingCount": 0,
       "screenshots": [
@@ -3285,7 +3285,7 @@
         "https://i.ibb.co/jPCzT1Cr/a67aa95cb98b.png"
       ],
       "showNewBadge": true,
-      "size": "128.11MB",
+      "size": "128.61MB",
       "version": "3.1",
       "viewCount": 7651
     }
@@ -3941,6 +3941,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1797748680030
+    "appsUpdatedAt": 1797748700780
   }
 }
