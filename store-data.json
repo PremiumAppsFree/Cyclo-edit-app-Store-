@@ -3203,61 +3203,7 @@
       "showNewBadge": true,
       "size": "333.26MB",
       "version": "19.6.0.",
-      "viewCount": 57912
-    },
-    "-P9Cv6RoDYAVqbuuoc_e": {
-      "addedTimestamp": 1797677414625,
-      "androidVersion": "17",
-      "averageRating": 4.9,
-      "category": "Premium Apps Free",
-      "companionIcon": "",
-      "companionLabel": "",
-      "companionUrl": "",
-      "companionUrl2": "",
-      "description": [
-        "⚙App Info (For Education Purpose):",
-        "🔘appx_store💰",
-        "🔘Your App✅",
-        "🔘 Direct Download & Install Supported ✅",
-        "🔘 No Harmful App, No Data Collection 🔒",
-        "🔘 Play Protect warning may appear because installer permission is used for APK install only ⚠️",
-        "🔘Lowest device working ✅",
-        "🔘Lighting animation✅",
-        "🔘Enjoy All❤️",
-        "🔘Testing App✔️",
-        "🔘 Old version delete ❗️",
-        "🔘All Devices Supported 💯",
-        "🔘Google加固 Protection 😀",
-        "╔════════════════════╗",
-        "❗️ Devloper by You",
-        "╚════════════════════╝"
-      ],
-      "hotItemBackgroundUrl": "https://i.ibb.co/sJsS3rN3/44d4c3d552c7.jpg",
-      "id": 103,
-      "img": "https://i.ibb.co/CKGFYYYK/57cc0ecefaa2.png",
-      "isHot": true,
-      "isNew": true,
-      "link": "https://github.com/PremiumAppsFree/apk-storage/releases/download/V1/x.App.Store_1.0.815.apk",
-      "link2": "",
-      "link3": "https://github.com/PremiumAppsFree/apk-storage/releases/download/V1/x.App.Store_1.0.815.apk",
-      "name": "Cyclo App Store",
-      "newSignalTimestamp": 1797677414625,
-      "playStoreLink": "",
-      "ratingCount": 2415,
-      "screenshots": [
-        "https://i.ibb.co/CpL7rLj1/a5184eec611a.png",
-        "https://i.ibb.co/N4pkw9K/a07f98a353f9.png",
-        "https://i.ibb.co/8LWhfGGP/ecff1d593e04.png",
-        "https://i.ibb.co/YKyXrCd/debedaee153e.png",
-        "https://i.ibb.co/zC0YF8k/861221d9b301.png",
-        "https://i.ibb.co/gbsJKJsZ/a47923245272.png",
-        "https://i.ibb.co/35ktZvzH/b48fca083f89.png",
-        "https://i.ibb.co/KxxyDsQV/706851cdf381.png"
-      ],
-      "showNewBadge": true,
-      "size": "6.44MB",
-      "version": "1.0.815",
-      "viewCount": 18495
+      "viewCount": 57914
     },
     "-P9HA0So9o-3AgWbCe94": {
       "addedTimestamp": 1797748693090,
@@ -3288,6 +3234,60 @@
       "size": "128.61MB",
       "version": "3.1",
       "viewCount": 7688
+    },
+    "-P9HNSW2P9EAhTd46vLo": {
+      "addedTimestamp": 1797752215408,
+      "androidVersion": "18",
+      "averageRating": 4.9,
+      "category": "Premium Apps Free",
+      "companionIcon": "",
+      "companionLabel": "",
+      "companionUrl": "",
+      "companionUrl2": "",
+      "description": [
+        "⚙App Info (For Education Purpose):",
+        "🔘appx_store💰",
+        "🔘Your App✅",
+        "🔘 Direct Download & Install Supported ✅",
+        "🔘 No Harmful App, No Data Collection 🔒",
+        "🔘 Play Protect warning may appear because installer permission is used for APK install only ⚠️",
+        "🔘Lowest device working ✅",
+        "🔘Lighting animation✅",
+        "🔘Enjoy All❤️",
+        "🔘Testing App✔️",
+        "🔘 Old version delete ❗️",
+        "🔘All Devices Supported 💯",
+        "🔘Google加固 Protection 😀",
+        "╔════════════════════╗",
+        "❗️ Devloper by You",
+        "╚════════════════════╝"
+      ],
+      "hotItemBackgroundUrl": "https://i.ibb.co/sJsS3rN3/44d4c3d552c7.jpg",
+      "id": 103,
+      "img": "https://i.ibb.co/CKGFYYYK/57cc0ecefaa2.png",
+      "isHot": true,
+      "isNew": true,
+      "link": "https://github.com/PremiumAppsFree/apk-storage/releases/download/V1/x.App.Store_1.0.817.apk",
+      "link2": "",
+      "link3": "https://github.com/PremiumAppsFree/apk-storage/releases/download/V1/x.App.Store_1.0.817.apk",
+      "name": "Cyclo App Store",
+      "newSignalTimestamp": 1797752215408,
+      "playStoreLink": "",
+      "ratingCount": 2415,
+      "screenshots": [
+        "https://i.ibb.co/CpL7rLj1/a5184eec611a.png",
+        "https://i.ibb.co/N4pkw9K/a07f98a353f9.png",
+        "https://i.ibb.co/8LWhfGGP/ecff1d593e04.png",
+        "https://i.ibb.co/YKyXrCd/debedaee153e.png",
+        "https://i.ibb.co/zC0YF8k/861221d9b301.png",
+        "https://i.ibb.co/gbsJKJsZ/a47923245272.png",
+        "https://i.ibb.co/35ktZvzH/b48fca083f89.png",
+        "https://i.ibb.co/KxxyDsQV/706851cdf381.png"
+      ],
+      "showNewBadge": true,
+      "size": "6.44MB",
+      "version": "1.0.817",
+      "viewCount": 18494
     }
   },
   "eventConfig": {
@@ -3881,6 +3881,12 @@
       "message": "VideoGPT is now available (v3.1). Open to download!",
       "timestamp": 1797748716223,
       "title": "App Updated: VideoGPT"
+    },
+    "-P9HNTmg_Yo-xvBPWne7": {
+      "imageUrl": "https://i.ibb.co/CKGFYYYK/57cc0ecefaa2.png",
+      "message": "Cyclo App Store is now available (v1.0.817). Open to download!",
+      "timestamp": 1797752221230,
+      "title": "App Updated: Cyclo App Store"
     }
   },
   "notificationConfig": {
@@ -3947,6 +3953,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1797752190831
+    "appsUpdatedAt": 1797752224807
   }
 }
