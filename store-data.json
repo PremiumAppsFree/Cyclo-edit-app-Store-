@@ -3303,12 +3303,12 @@
     "presetId": "",
     "profileBgImage": "https://i.ibb.co/k2ybbgWG/fd310ca8ffe3.png",
     "siteTitle": "",
-    "themeHtml": "",
+    "themeHtml": "<!DOCTYPE html><html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{margin:0;padding:0}html,body{height:100%;overflow:hidden;background:#000}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}</style></head><body><video autoplay loop playsinline><source src=\"https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/lv_0_20261220211857.mp4\" type=\"video/mp4\"></video></body></html>",
     "themeImageUrl": "",
-    "themeType": "none",
-    "uiType": "none",
+    "themeType": "html",
+    "uiType": "video",
     "videoSound": true,
-    "videoUrl": ""
+    "videoUrl": "https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/lv_0_20261220211857.mp4"
   },
   "premiumConfig": {
     "binance": "",
@@ -3966,6 +3966,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1797782212424
+    "appsUpdatedAt": 1797782234924
   }
 }
