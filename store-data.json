@@ -3303,12 +3303,12 @@
     "presetId": "",
     "profileBgImage": "https://i.ibb.co/k2ybbgWG/fd310ca8ffe3.png",
     "siteTitle": "",
-    "themeHtml": "<!DOCTYPE html><html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{margin:0;padding:0}html,body{height:100%;overflow:hidden;background:#000}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}</style></head><body><video autoplay loop playsinline><source src=\"https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/Aayush_Thakur_on_Instagram___Celestial_Blade%F0%9F%92%9C%F0%9F%94%A5__Created_using_@higgsfield.ai___cosmic_samurai,_ronin_warrior,_celestial_samurai,_anime_wallpaper,_an(1080p).mp4\" type=\"video/mp4\"></video></body></html>",
+    "themeHtml": "",
     "themeImageUrl": "",
-    "themeType": "html",
-    "uiType": "video",
+    "themeType": "none",
+    "uiType": "none",
     "videoSound": true,
-    "videoUrl": "https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/Aayush_Thakur_on_Instagram___Celestial_Blade%F0%9F%92%9C%F0%9F%94%A5__Created_using_@higgsfield.ai___cosmic_samurai,_ronin_warrior,_celestial_samurai,_anime_wallpaper,_an(1080p).mp4"
+    "videoUrl": ""
   },
   "premiumConfig": {
     "binance": "",
@@ -3966,6 +3966,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1797782182358
+    "appsUpdatedAt": 1797782212424
   }
 }
