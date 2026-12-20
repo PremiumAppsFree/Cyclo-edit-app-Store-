@@ -156,7 +156,7 @@
       ],
       "size": "62.39MB",
       "version": "3.0.415.547",
-      "viewCount": 4460
+      "viewCount": 4461
     },
     "-OVrDd1dF-M5q4exMsm0": {
       "addedTimestamp": 1753273241778,
@@ -485,7 +485,7 @@
       "ratingCount": 60,
       "size": "53.18MB",
       "version": "7.70.9",
-      "viewCount": 2941
+      "viewCount": 2942
     },
     "-OZ7TsA4WKKvbLMrOhP1": {
       "addedTimestamp": 1756783935680,
@@ -1008,7 +1008,7 @@
       "ratingCount": 0,
       "size": "30.21MB",
       "version": "3.0.8",
-      "viewCount": 1052
+      "viewCount": 1053
     },
     "-OcuASTh5xiceBglWbQq": {
       "addedTimestamp": 1761912673253,
@@ -1537,7 +1537,7 @@
       "ratingCount": 0,
       "size": "79.9 MB",
       "version": "2.0.9",
-      "viewCount": 2969
+      "viewCount": 2971
     },
     "-Oqir-7_MUchYvazN1rZ": {
       "addedTimestamp": 1776755147627,
@@ -3082,7 +3082,7 @@
       "showNewBadge": true,
       "size": "68.08MB",
       "version": "4.0.04.1127.03",
-      "viewCount": 33761
+      "viewCount": 33762
     },
     "-P8h97pqNWSIinjVuB06": {
       "addedTimestamp": 1797127704078,
@@ -3114,7 +3114,7 @@
       "showNewBadge": true,
       "size": "110.22MB",
       "version": "28.48.7",
-      "viewCount": 10947
+      "viewCount": 10948
     },
     "-P9CcLCLh6-wC1QZfh4_": {
       "addedTimestamp": 1797672494333,
@@ -3203,7 +3203,7 @@
       "showNewBadge": true,
       "size": "333.26MB",
       "version": "19.6.0.",
-      "viewCount": 57861
+      "viewCount": 57864
     },
     "-P9Cv6RoDYAVqbuuoc_e": {
       "addedTimestamp": 1797677414625,
@@ -3257,7 +3257,7 @@
       "showNewBadge": true,
       "size": "6.44MB",
       "version": "1.0.815",
-      "viewCount": 18459
+      "viewCount": 18460
     },
     "-P9HA0So9o-3AgWbCe94": {
       "addedTimestamp": 1797748693090,
@@ -3287,7 +3287,7 @@
       "showNewBadge": true,
       "size": "128.61MB",
       "version": "3.1",
-      "viewCount": 7663
+      "viewCount": 7664
     }
   },
   "eventConfig": {
@@ -3302,11 +3302,11 @@
     "presetId": "",
     "profileBgImage": "https://i.ibb.co/k2ybbgWG/fd310ca8ffe3.png",
     "siteTitle": "",
-    "themeHtml": "<!DOCTYPE html><html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{margin:0;padding:0}html,body{height:100%;overflow:hidden;background:#000}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}</style></head><body><video autoplay loop playsinline><source src=\"https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/Aayush_Thakur_on_Instagram___Celestial_Blade%F0%9F%92%9C%F0%9F%94%A5__Created_using_@higgsfield.ai___cosmic_samurai,_ronin_warrior,_celestial_samurai,_anime_wallpaper,_an(1080p).mp4\" type=\"video/mp4\"></video></body></html>",
+    "themeHtml": "<!DOCTYPE html><html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{margin:0;padding:0}html,body{height:100%;overflow:hidden;background:#000}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}</style></head><body><video autoplay muted loop playsinline><source src=\"https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/Aayush_Thakur_on_Instagram___Celestial_Blade%F0%9F%92%9C%F0%9F%94%A5__Created_using_@higgsfield.ai___cosmic_samurai,_ronin_warrior,_celestial_samurai,_anime_wallpaper,_an(1080p).mp4\" type=\"video/mp4\"></video></body></html>",
     "themeImageUrl": "",
     "themeType": "html",
     "uiType": "video",
-    "videoSound": true,
+    "videoSound": false,
     "videoUrl": "https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/Aayush_Thakur_on_Instagram___Celestial_Blade%F0%9F%92%9C%F0%9F%94%A5__Created_using_@higgsfield.ai___cosmic_samurai,_ronin_warrior,_celestial_samurai,_anime_wallpaper,_an(1080p).mp4"
   },
   "premiumConfig": {
@@ -3947,6 +3947,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1797749598442
+    "appsUpdatedAt": 1797749701032
   }
 }
