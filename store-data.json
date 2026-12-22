@@ -3900,6 +3900,12 @@
       "message": "Cyclo App Store is now available (v1.0.819). Open to download!",
       "timestamp": 1797778463128,
       "title": "App Updated: Cyclo App Store"
+    },
+    "-P9SGgJVaqGNgxvulWWG": {
+      "imageUrl": "https://i.ibb.co/Wv0K8cqX/2e5a389b9158.png",
+      "message": "VideoGPT is now available (v3.1). Open to download!",
+      "timestamp": 1797934990998,
+      "title": "App Updated: VideoGPT"
     }
   },
   "notificationConfig": {
@@ -3966,6 +3972,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1797934988476
+    "appsUpdatedAt": 1797934993789
   }
 }
