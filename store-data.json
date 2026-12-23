@@ -3914,6 +3914,12 @@
       "message": "VideoGPT is now available (v3.1). Open to download!",
       "timestamp": 1797934990998,
       "title": "App Updated: VideoGPT"
+    },
+    "-P9X9PO8tFuy9PvytEAV": {
+      "imageUrl": "https://i.ibb.co/7dcNgn8Y/df00608d6a4b.png",
+      "message": "Spotify Gold is now available (v1.5.0). Open to download!",
+      "timestamp": 1798016968588,
+      "title": "App Updated: Spotify Gold"
     }
   },
   "notificationConfig": {
@@ -3980,6 +3986,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1798016966715
+    "appsUpdatedAt": 1798016972433
   }
 }
