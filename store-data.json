@@ -543,7 +543,7 @@
       "ratingCount": 500,
       "size": "90.40MB",
       "version": "3.95.2",
-      "viewCount": 8915
+      "viewCount": 8916
     },
     "-OZEKGDh9n5V4iY-0jvq": {
       "addedTimestamp": 1756898857735,
@@ -1596,7 +1596,7 @@
       ],
       "size": "92.50MB",
       "version": "1.2.2",
-      "viewCount": 2611
+      "viewCount": 2612
     },
     "-Os58UwG1dpdKOwSXPS7": {
       "addedTimestamp": 1778219613876,
@@ -1684,7 +1684,7 @@
       "ratingCount": 0,
       "size": "64.63MB",
       "version": "26.04.14.2",
-      "viewCount": 6269
+      "viewCount": 6270
     },
     "-OsQp_nSNkcpwCzDa4MT": {
       "addedTimestamp": 1778583493944,
@@ -2450,7 +2450,7 @@
       "showNewBadge": true,
       "size": "24.64MB",
       "version": "3.7.50.12",
-      "viewCount": 1100
+      "viewCount": 1101
     },
     "-OzsheC2cHF09G3rDrbb": {
       "addedTimestamp": 1786584146732,
@@ -3063,7 +3063,7 @@
       "showNewBadge": true,
       "size": "333.9MB",
       "version": "20.5.0",
-      "viewCount": 35595
+      "viewCount": 35596
     },
     "-P9CeQlYZVEhPvpCJ9LF": {
       "addedTimestamp": 1797673041441,
@@ -3122,7 +3122,7 @@
       "showNewBadge": true,
       "size": "333.26MB",
       "version": "19.6.0.",
-      "viewCount": 60452
+      "viewCount": 60453
     },
     "-P9IDm4SkkE6f3CBCRFY": {
       "addedTimestamp": 1797766455422,
@@ -3212,7 +3212,7 @@
       "showNewBadge": true,
       "size": "6.44MB",
       "version": "1.0.819",
-      "viewCount": 20099
+      "viewCount": 20102
     },
     "-P9SGf6XasEoBukPtqjK": {
       "addedTimestamp": 1797934985430,
@@ -3242,7 +3242,7 @@
       "showNewBadge": true,
       "size": "128.71MB",
       "version": "3.1",
-      "viewCount": 8363
+      "viewCount": 8364
     },
     "-P9X9OO-Yw98CgWidcWS": {
       "addedTimestamp": 1798016963879,
@@ -3268,7 +3268,7 @@
       "showNewBadge": true,
       "size": "34.21MB",
       "version": "1.5.0",
-      "viewCount": 6704
+      "viewCount": 6705
     }
   },
   "eventConfig": {
@@ -3317,7 +3317,7 @@
       "m3": "199",
       "m6": "349"
     },
-    "razorpay": "",
+    "razorpay": "https://razorpay.me/@PremiumAppsFree",
     "stripe": "",
     "telegram": "https://t.me/CYCLOEDITS_BACKUPS",
     "upi": "Q053155765@ybl"
@@ -3958,6 +3958,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1798049355470
+    "appsUpdatedAt": 1798049460740
   }
 }
