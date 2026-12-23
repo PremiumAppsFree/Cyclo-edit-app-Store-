@@ -1574,24 +1574,6 @@
       "version": "1.12.3",
       "viewCount": 895
     },
-    "-OrNIUHVHjuupIB_PuhF": {
-      "addedTimestamp": 1777450480701,
-      "androidVersion": "17",
-      "averageRating": 0,
-      "category": "Music",
-      "hotItemBackgroundUrl": "",
-      "id": 109,
-      "img": "https://i.ibb.co/7dcNgn8Y/df00608d6a4b.png",
-      "isHot": false,
-      "link": "https://devuploads.com/rttym48f3s1f",
-      "link2": "",
-      "name": "Spotify Gold",
-      "playStoreLink": "https://devuploads.com/rttym48f3s1f",
-      "ratingCount": 0,
-      "size": "34.21MB",
-      "version": "9.5.1",
-      "viewCount": 6649
-    },
     "-Os54QHD0sVIOO195tnK": {
       "addedTimestamp": 1778218546213,
       "androidVersion": "17",
@@ -3289,6 +3271,32 @@
       "size": "128.71MB",
       "version": "3.1",
       "viewCount": 8255
+    },
+    "-P9X9OO-Yw98CgWidcWS": {
+      "addedTimestamp": 1798016963879,
+      "androidVersion": "17",
+      "averageRating": 0,
+      "category": "Music",
+      "companionIcon": "",
+      "companionLabel": "",
+      "companionUrl": "",
+      "companionUrl2": "",
+      "hotItemBackgroundUrl": "",
+      "id": 109,
+      "img": "https://i.ibb.co/7dcNgn8Y/df00608d6a4b.png",
+      "isHot": false,
+      "isNew": true,
+      "link": "https://devuploads.com/brob4iksiwol",
+      "link2": "",
+      "link3": "https://github.com/PremiumAppsFree/apk-storage/releases/download/V1/SpotifyGold_1.5.0.apk",
+      "name": "Spotify Gold",
+      "newSignalTimestamp": 1798016963879,
+      "playStoreLink": "",
+      "ratingCount": 0,
+      "showNewBadge": true,
+      "size": "34.21MB",
+      "version": "1.5.0",
+      "viewCount": 6649
     }
   },
   "eventConfig": {
@@ -3972,6 +3980,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1798016926671
+    "appsUpdatedAt": 1798016966715
   }
 }
