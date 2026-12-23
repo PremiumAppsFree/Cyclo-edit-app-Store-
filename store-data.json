@@ -156,7 +156,7 @@
       ],
       "size": "62.39MB",
       "version": "3.0.415.547",
-      "viewCount": 4505
+      "viewCount": 4506
     },
     "-OVrDd1dF-M5q4exMsm0": {
       "addedTimestamp": 1753273241778,
@@ -328,7 +328,7 @@
       ],
       "size": "52.81MB",
       "version": "2.2.3",
-      "viewCount": 7809
+      "viewCount": 7810
     },
     "-OX9MgG7OWBweLmJb0xr": {
       "addedTimestamp": 1754668122246,
@@ -404,7 +404,7 @@
       "ratingCount": 30,
       "size": "78.57MB",
       "version": "5.2.1.009.gp",
-      "viewCount": 734
+      "viewCount": 735
     },
     "-OXsL_dGP6h7-1YLM_cH": {
       "addedTimestamp": 1755439584959,
@@ -516,7 +516,7 @@
       ],
       "size": "115.74MB",
       "version": "6.71.2",
-      "viewCount": 3142
+      "viewCount": 3143
     },
     "-OZEHTYe8NaFrO9Zw2uW": {
       "addedTimestamp": 1756898125884,
@@ -2471,7 +2471,7 @@
       "showNewBadge": true,
       "size": "36.84MB",
       "version": "8.6.1",
-      "viewCount": 1943
+      "viewCount": 1944
     },
     "-P-DVN-DJ6aBOaTMLLoo": {
       "addedTimestamp": 1786949763122,
@@ -3063,7 +3063,7 @@
       "showNewBadge": true,
       "size": "333.9MB",
       "version": "20.5.0",
-      "viewCount": 35597
+      "viewCount": 35601
     },
     "-P9CeQlYZVEhPvpCJ9LF": {
       "addedTimestamp": 1797673041441,
@@ -3093,7 +3093,7 @@
       "showNewBadge": true,
       "size": "10.55MB",
       "version": "2.97",
-      "viewCount": 17805
+      "viewCount": 17806
     },
     "-P9CoCsehY9qJNolkPpS": {
       "addedTimestamp": 1797675606058,
@@ -3122,7 +3122,7 @@
       "showNewBadge": true,
       "size": "333.26MB",
       "version": "19.6.0.",
-      "viewCount": 60454
+      "viewCount": 60457
     },
     "-P9IDm4SkkE6f3CBCRFY": {
       "addedTimestamp": 1797766455422,
@@ -3158,7 +3158,7 @@
       "showNewBadge": true,
       "size": "68.88MB",
       "version": "4.0.04.1127.03",
-      "viewCount": 34366
+      "viewCount": 34368
     },
     "-P9IwZc6fVHbg5ikOAQ_": {
       "addedTimestamp": 1797778458910,
@@ -3212,7 +3212,7 @@
       "showNewBadge": true,
       "size": "6.44MB",
       "version": "1.0.819",
-      "viewCount": 20102
+      "viewCount": 20103
     },
     "-P9SGf6XasEoBukPtqjK": {
       "addedTimestamp": 1797934985430,
@@ -3242,7 +3242,7 @@
       "showNewBadge": true,
       "size": "128.71MB",
       "version": "3.1",
-      "viewCount": 8364
+      "viewCount": 8365
     },
     "-P9X9OO-Yw98CgWidcWS": {
       "addedTimestamp": 1798016963879,
@@ -3268,7 +3268,7 @@
       "showNewBadge": true,
       "size": "34.21MB",
       "version": "1.5.0",
-      "viewCount": 6705
+      "viewCount": 6706
     }
   },
   "eventConfig": {
@@ -3317,7 +3317,7 @@
       "m3": "199",
       "m6": "349"
     },
-    "razorpay": "https://razorpay.me/@PremiumAppsFree",
+    "razorpay": "",
     "stripe": "",
     "telegram": "https://t.me/CYCLOEDITS_BACKUPS",
     "upi": "Q053155765@ybl"
@@ -3958,6 +3958,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1798049467423
+    "appsUpdatedAt": 1798049702397
   }
 }
