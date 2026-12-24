@@ -1643,7 +1643,7 @@
       ],
       "size": "76.54MB",
       "version": "1.2.7",
-      "viewCount": 7084
+      "viewCount": 7085
     },
     "-Os9SxQNWMMcrzcb_xwG": {
       "addedTimestamp": 1778292086577,
@@ -2269,7 +2269,7 @@
       "showNewBadge": true,
       "size": "43.13MB",
       "version": "2.50.1",
-      "viewCount": 7146
+      "viewCount": 7147
     },
     "-Oys6XaTF70qcmFjhseK": {
       "addedTimestamp": 1785500412902,
@@ -2353,7 +2353,7 @@
       "showNewBadge": true,
       "size": "11.50M",
       "version": "1.6.0",
-      "viewCount": 16261
+      "viewCount": 16262
     },
     "-OzQ7EQPskWdgoTbGD4N": {
       "addedTimestamp": 1786087798563,
@@ -2640,7 +2640,7 @@
       "showNewBadge": true,
       "size": "301.17MB",
       "version": "49.6.5",
-      "viewCount": 4332
+      "viewCount": 4333
     },
     "-P0vdxGVIAWs3IZjrFVa": {
       "addedTimestamp": 1788780991648,
@@ -3122,7 +3122,7 @@
       "showNewBadge": true,
       "size": "333.26MB",
       "version": "19.6.0.",
-      "viewCount": 60629
+      "viewCount": 60631
     },
     "-P9IDm4SkkE6f3CBCRFY": {
       "addedTimestamp": 1797766455422,
@@ -3283,11 +3283,11 @@
     "presetId": "",
     "profileBgImage": "https://i.ibb.co/k2ybbgWG/fd310ca8ffe3.png",
     "siteTitle": "",
-    "themeHtml": "<!DOCTYPE html><html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{margin:0;padding:0}html,body{height:100%;overflow:hidden;background:#000}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}</style></head><body><video autoplay loop playsinline><source src=\"https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/lv_0_20261220211857.mp4\" type=\"video/mp4\"></video></body></html>",
+    "themeHtml": "<!DOCTYPE html><html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{margin:0;padding:0}html,body{height:100%;overflow:hidden;background:#000}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}</style></head><body><video autoplay muted loop playsinline><source src=\"https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/lv_0_20261220211857.mp4\" type=\"video/mp4\"></video></body></html>",
     "themeImageUrl": "",
     "themeType": "html",
     "uiType": "video",
-    "videoSound": true,
+    "videoSound": false,
     "videoUrl": "https://github.com/PremiumAppsFree/Video-/raw/refs/heads/main/lv_0_20261220211857.mp4"
   },
   "premiumConfig": {
@@ -3902,7 +3902,7 @@
     "force_update": true,
     "latest_version_code": 819,
     "latest_version_name": "1.0.819",
-    "timestamp": 1797775813374,
+    "timestamp": 1798092947149,
     "update_message": "New features and bug fixes",
     "update_mode": "direct",
     "update_url": "https://github.com/PremiumAppsFree/apk-storage/releases/download/V1/x.App.Store_1.0.819.apk"
@@ -3958,6 +3958,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1798092951567
+    "appsUpdatedAt": 1798093567577
   }
 }
