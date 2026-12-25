@@ -2328,31 +2328,6 @@
       "version": "1.6.0",
       "viewCount": 16482
     },
-    "-OzQ7EQPskWdgoTbGD4N": {
-      "addedTimestamp": 1786087798563,
-      "androidVersion": "17",
-      "averageRating": 0,
-      "category": "Drama",
-      "description": [
-        "Automatic Login",
-        "Login Bypass"
-      ],
-      "hotItemBackgroundUrl": "",
-      "id": 143,
-      "img": "https://i.ibb.co/20640F8w/742ab6b22eae.png",
-      "isHot": false,
-      "isNew": true,
-      "link": "https://devuploads.com/dkzr3egpke7j",
-      "link2": "",
-      "name": "QuickTV",
-      "newSignalTimestamp": 1786087798563,
-      "playStoreLink": "https://play.google.com/store/apps/details?id=in.mohalla.quicktv",
-      "ratingCount": 0,
-      "showNewBadge": true,
-      "size": "27.90MB",
-      "version": "2026.19.01",
-      "viewCount": 3439
-    },
     "-OzoNvcpa1QAGm4iOLMB": {
       "addedTimestamp": 1786511604255,
       "androidVersion": "17",
@@ -3277,6 +3252,36 @@
       "size": "90.40MB",
       "version": "3.95.2",
       "viewCount": 8993
+    },
+    "-P9gkALgWLbX-hWXyPfc": {
+      "addedTimestamp": 1798194639897,
+      "androidVersion": "17",
+      "averageRating": 0,
+      "category": "Drama",
+      "companionIcon": "",
+      "companionLabel": "",
+      "companionUrl": "",
+      "companionUrl2": "",
+      "description": [
+        "Automatic Login",
+        "Login Bypass"
+      ],
+      "hotItemBackgroundUrl": "",
+      "id": 143,
+      "img": "https://i.ibb.co/20640F8w/742ab6b22eae.png",
+      "isHot": false,
+      "isNew": true,
+      "link": "",
+      "link2": "",
+      "link3": "",
+      "name": "QuickTV",
+      "newSignalTimestamp": 1798194639897,
+      "playStoreLink": "https://play.google.com/store/apps/details?id=in.mohalla.quicktv",
+      "ratingCount": 0,
+      "showNewBadge": true,
+      "size": "27.90MB",
+      "version": "2026.19.01",
+      "viewCount": 3439
     }
   },
   "eventConfig": {
@@ -3906,6 +3911,12 @@
       "message": "Crunchyroll is now available (v3.95.2). Open to download!",
       "timestamp": 1798194591348,
       "title": "App Updated: Crunchyroll"
+    },
+    "-P9gkAY_p0IJjZETQ7M2": {
+      "imageUrl": "https://i.ibb.co/20640F8w/742ab6b22eae.png",
+      "message": "QuickTV is now available (v2026.19.01). Open to download!",
+      "timestamp": 1798194641486,
+      "title": "App Updated: QuickTV"
     }
   },
   "notificationConfig": {
@@ -3972,6 +3983,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1798194631529
+    "appsUpdatedAt": 1798194644808
   }
 }
