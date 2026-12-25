@@ -1643,7 +1643,7 @@
       ],
       "size": "76.54MB",
       "version": "1.2.7",
-      "viewCount": 7124
+      "viewCount": 7125
     },
     "-Os9SxQNWMMcrzcb_xwG": {
       "addedTimestamp": 1778292086577,
@@ -2353,7 +2353,7 @@
       "showNewBadge": true,
       "size": "11.50M",
       "version": "1.6.0",
-      "viewCount": 16378
+      "viewCount": 16381
     },
     "-OzQ7EQPskWdgoTbGD4N": {
       "addedTimestamp": 1786087798563,
@@ -3122,7 +3122,7 @@
       "showNewBadge": true,
       "size": "333.26MB",
       "version": "19.6.0.",
-      "viewCount": 61027
+      "viewCount": 61030
     },
     "-P9IDm4SkkE6f3CBCRFY": {
       "addedTimestamp": 1797766455422,
@@ -3212,7 +3212,7 @@
       "showNewBadge": true,
       "size": "6.44MB",
       "version": "1.0.819",
-      "viewCount": 20441
+      "viewCount": 20442
     },
     "-P9SGf6XasEoBukPtqjK": {
       "addedTimestamp": 1797934985430,
@@ -3311,11 +3311,11 @@
     "giftCards": "PhonePe Gift Card, Amazon Pay, Google Play",
     "paypal": "",
     "prices": {
-      "m1": "99",
-      "m12": "599",
-      "m2": "159",
-      "m3": "199",
-      "m6": "349"
+      "m1": "30",
+      "m12": "200",
+      "m2": "75",
+      "m3": "100",
+      "m6": "130"
     },
     "razorpay": "",
     "stripe": "",
@@ -3958,6 +3958,6 @@
     }
   },
   "meta": {
-    "appsUpdatedAt": 1798170089027
+    "appsUpdatedAt": 1798170109461
   }
 }
